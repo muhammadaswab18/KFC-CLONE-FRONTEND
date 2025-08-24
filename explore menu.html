@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KFC Style Navbar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white font-sans">
+
+  <!-- Navbar start -->
+  <nav class="flex items-center justify-between px-12 py-4 bg-black">
+    
+    <!-- Left: Menu + Logo -->
+    <div class="flex items-center space-x-4">
+      <button class="text-2xl">&#9776;</button>
+      <span class="text-red-600 font-extrabold text-2xl italic">KFC</span>
+
+      <!-- Delivery & Pickup -->
+      <div class="flex items-center space-x-2 ml-4">
+        <button class="bg-[#1c1c1c] text-white font-bold px-3 py-2 rounded-md text-sm flex items-center space-x-1">
+          <img src="https://cdn-icons-png.flaticon.com/512/929/929426.png" alt="delivery" class="w-4 h-4" />
+          <span>DELIVERY</span>
+        </button>
+        <button class="border border-red-600 text-white font-bold px-3 py-2 rounded-md text-sm flex items-center space-x-1 bg-[#1c1c1c]">
+          <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="pickup" class="w-4 h-4" />
+          <span>PICKUP</span>
+        </button>
+      </div>
+
+      <!-- Pickup Location -->
+      <div class="bg-[#1c1c1c] px-4 py-2 rounded-md ml-4">
+        <p class="text-xs text-gray-300">Pickup From</p>
+        <p class="text-sm font-semibold">Defence 26th Street</p>
+      </div>
+    </div>
+
+    <!-- Right: Cart + Login -->
+    <div class="flex items-center space-x-4">
+      <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="cart" class="w-6 h-6" />
+      <button class="bg-red-600 text-white font-bold px-4 py-2 rounded-md text-sm">LOGIN</button>
+    </div>
+  </nav>
+
+  <!-- Tabs -->
+  <div class="flex gap-2 px-28 py-4">
+    <button class="bg-[#1c1c1c] hover:bg-red-600 text-white font-semibold px-4 py-2 rounded-md">Promotion</button>
+    <a href="./everyday"><button class="bg-[#1c1c1c] hover:bg-red-600 text-white font-semibold px-4 py-2 rounded-md">Everyday Value</button></a>
+    <button class="bg-[#1c1c1c] hover:bg-red-600 text-white font-semibold px-4 py-2 rounded-md">Ala-Carte-&-Combos</button>
+    <button class="bg-[#1c1c1c] hover:bg-red-600 text-white font-semibold px-4 py-2 rounded-md">Signature-Boxes</button>
+    <button class="bg-[#1c1c1c] hover:bg-red-600 text-white font-semibold px-4 py-2 rounded-md">Sharing</button>
+    <button class="bg-[#1c1c1c] hover:bg-red-600 text-white font-semibold px-4 py-2 rounded-md">Snacks-&-Beverages</button>
+    <button class="bg-[#1c1c1c] hover:bg-red-600 text-white font-semibold px-4 py-2 rounded-md">Midnight (Start at 12 am)</button>
+  </div>
+<!-- navbar end -->
+ <!-- promotion start -->
+ <section class="bg-black text-white font-sans px-12">
+
+  <!-- Promotion Heading -->
+  <div class="px-8 pt-6">
+    <h2 class="text-2xl font-extrabold uppercase">Promotion</h2>
+    <div class="h-1 w-20 bg-red-600 mt-1"></div>
+  </div>
+
+  <!-- Grid + Cart -->
+  <div class="flex flex-col lg:flex-row justify-between px-6 pt-6 gap-6">
+
+    <!-- Left: Product Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 flex-1">
+      <!-- Card 1 -->
+      <div class="bg-[#1c1c1c] rounded-xl p-4 relative">
+        <img src="./promotion img 1.png" class="rounded-xl mx-auto" />
+        <h3 class="font-bold text-lg mt-4">3 For 399</h3>
+        <p class="text-sm text-gray-300">3 Hot & Crispy Chicken Drumsticks</p>
+        <p class="mt-2 font-bold">Rs 399</p>
+        <button class="bg-red-600 mt-4 w-full py-2 rounded-md font-bold text-sm">+ ADD TO BUCKET</button>
+        <span class="absolute top-4 right-4 text-red-600 text-xl">♥</span>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-[#1c1c1c] rounded-xl p-4 relative">
+        <img src="./promotion img 2.png" class="rounded-xl mx-auto" />
+        <h3 class="font-bold text-lg mt-4">Ramen Wings</h3>
+        <p class="text-sm text-gray-300">Hot and crispy 8 pcs of wings glazed in spicy Ramen Sauce</p>
+        <p class="mt-2 font-bold">Rs 775</p>
+        <button class="bg-red-600 mt-4 w-full py-2 rounded-md font-bold text-sm">+ ADD TO BUCKET</button>
+        <span class="absolute top-4 right-4 text-red-600 text-xl">♥</span>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-[#1c1c1c] rounded-xl p-4 relative">
+        <img src="./promotion img 3.png" class="rounded-xl mx-auto" />
+        <h3 class="font-bold text-lg mt-4">3rilling</h3>
+        <p class="text-sm text-gray-300">3 Zinger Burgers +3 Chicken Drumsticks + 1 Fries Bucket + ...</p>
+        <p class="mt-2 font-bold">Rs 1790</p>
+        <button class="bg-red-600 mt-4 w-full py-2 rounded-md font-bold text-sm">+ ADD TO BUCKET</button>
+        <span class="absolute top-4 right-4 text-red-600 text-xl">♥</span>
+      </div>
+    </div>
+
+    <!-- Right: Cart -->
+    <div class="bg-[#1c1c1c] w-full lg:w-80 rounded-xl p-4">
+      <div class="border-b border-red-600 pb-2 mb-4">
+        <h3 class="text-lg font-semibold">1 Item Added</h3>
+      </div>
+      
+      <div class="bg-black p-2 rounded-md flex justify-between items-center">
+        <div class="flex items-center gap-2">
+          <img src="./promotion img 3.png" class="w-12 h-12 rounded-md" />
+          <div>
+            <p class="font-semibold text-sm">3rilling</p>
+            <div class="flex items-center mt-1">
+              <button class="bg-[#1c1c1c] px-2">-</button>
+              <span class="px-2">1</span>
+              <button class="bg-[#1c1c1c] px-2">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="text-right">
+          <p class="font-bold text-sm">Rs 1790</p>
+          <button class="bg-red-600 text-xs px-3 py-1 mt-1 rounded">DETAILS ▼</button>
+        </div>
+      </div>
+
+      <!-- Footer Cart Total -->
+      <div class="fixed bottom-0 right-0 left-0 lg:left-auto lg:right-6 lg:w-80 bg-red-600 p-4 text-white rounded-t-lg flex justify-between items-center text-sm font-semibold">
+        <span>1 Item</span>
+        <span>Rs 1790</span>
+        <button class="underline ml-auto">View Bucket</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+<!-- promotion end -->
+
+ <!-- everyday value  strt-->
+<section>
+  <div class="px-16 pt-6">
+    <div id="everyday"><h2 class="text-2xl font-extrabold uppercase" id="everyday">EVERYDAY VALUE</h2></div>
+    <div class="h-1 w-20 bg-red-600 mt-1"></div>
+  </div>
+
+  <!-- Grid + Cart -->
+  <div class="flex flex-col lg:flex-row justify-between px-16 pt-6 gap-6">
+
+    <!-- Left: Product Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 flex-1">
+
+      <!-- Card 1 -->
+      <div class="bg-[#1c1c1c] rounded-xl p-4 relative">
+        <img src="./every1.png" class="rounded-xl mx-auto h-[220px] object-cover" />
+        <h3 class="font-bold text-lg mt-4">3 For 399</h3>
+        <p class="text-sm text-gray-300">Krunch Burger</p>
+        <p class="mt-2 font-bold">Rs 399</p>
+        <button class="bg-red-600 mt-4 w-full py-2 rounded-md font-bold text-sm">+ ADD TO BUCKET</button>
+        <span class="absolute top-4 right-4 text-red-600 text-xl">♥</span>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-[#1c1c1c] rounded-xl p-4 relative">
+        <img src="./every2.png" class="rounded-xl mx-auto h-[220px] object-cover" />
+        <h3 class="font-bold text-lg mt-4">Garlic Mayo</h3>
+        <p class="text-sm text-gray-300">Hot and crispy 8 pcs of wings glazed in spicy Ramen Sauce</p>
+        <p class="mt-2 font-bold">Rs 775</p>
+        <button class="bg-red-600 mt-4 w-full py-2 rounded-md font-bold text-sm">+ ADD TO BUCKET</button>
+        <span class="absolute top-4 right-4 text-red-600 text-xl">♥</span>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-[#1c1c1c] rounded-xl p-4 relative">
+        <img src="./every3.png" class="rounded-xl mx-auto h-[220px] object-cover" />
+        <h3 class="font-bold text-lg mt-4">Zingeratha</h3>
+        <p class="text-sm text-gray-300">Tender boneless strips,sliced<br>onions tangy imli.</p>
+        <p class="mt-2 font-bold">Rs 1790</p>
+        <button class="bg-red-600 mt-4 w-full py-2 rounded-md font-bold text-sm">+ ADD TO BUCKET</button>
+        <span class="absolute top-4 right-4 text-red-600 text-xl">♥</span>
+      </div>
+
+    </div>
+
+    <!-- Right: Cart (optional, blank for now) -->
+
+  </div>
+  <div class="flex flex-col lg:flex-row justify-between px-16 pt-6 gap-6">
+
+    <!-- Left: Product Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 flex-1">
+
+      <!-- Card 4 -->
+      <div class="bg-[#1c1c1c] rounded-xl p-4 relative">
+        <img src="./every4.png" class="rounded-xl mx-auto h-[220px] object-cover" />
+        <h3 class="font-bold text-lg mt-4">3 For 399</h3>
+        <p class="text-sm text-gray-300">Krunch Burger</p>
+        <p class="mt-2 font-bold">Rs 399</p>
+        <button class="bg-red-600 mt-4 w-full py-2 rounded-md font-bold text-sm">+ ADD TO BUCKET</button>
+        <span class="absolute top-4 right-4 text-red-600 text-xl">♥</span>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-[#1c1c1c] rounded-xl p-4 relative">
+        <img src="./every5.png" class="rounded-xl mx-auto h-[220px] object-cover" />
+        <h3 class="font-bold text-lg mt-4">Garlic Mayo</h3>
+        <p class="text-sm text-gray-300">Hot and crispy 8 pcs of wings glazed in spicy Ramen Sauce</p>
+        <p class="mt-2 font-bold">Rs 775</p>
+        <button class="bg-red-600 mt-4 w-full py-2 rounded-md font-bold text-sm">+ ADD TO BUCKET</button>
+        <span class="absolute top-4 right-4 text-red-600 text-xl">♥</span>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-[#1c1c1c] rounded-xl p-4 relative">
+        <img src="./every6.png" class="rounded-xl mx-auto h-[220px] object-cover" />
+        <h3 class="font-bold text-lg mt-4">Zingeratha</h3>
+        <p class="text-sm text-gray-300">Tender boneless strips,sliced<br>onions tangy imli.</p>
+        <p class="mt-2 font-bold">Rs 1790</p>
+        <button class="bg-red-600 mt-4 w-full py-2 rounded-md font-bold text-sm">+ ADD TO BUCKET</button>
+        <span class="absolute top-4 right-4 text-red-600 text-xl">♥</span>
+      </div>
+
+    </div>
+
+    <!-- Right: Cart (optional, blank for now) -->
+
+  </div>
+<!-- promotion end -->
+</section>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body  class="bg-black text-white font-sans">
+    <!-- Navbar start -->
+<header class="relative bg-black text-white py-3 px-14 flex items-center justify-center">
+
+  <!-- Left Section -->
+  <div class="absolute left-4 flex items-center px-10 space-x-4">
+    <!-- Hamburger Toggle -->
+    <label for="toggleSidebar" class="cursor-pointer text-white text-2xl">&#9776;</label>
+
+    <!-- KFC Logo -->
+    <span class="text-red-600 font-bold text-xl">KFC</span>
+
+    <!-- Delivery / Pickup -->
+    <div class="flex space-x-2">
+      <button class="flex items-center bg-black px-3 py-1 rounded text-sm">
+        <img src="https://img.icons8.com/ios-filled/20/ffffff/motorcycle.png" class="w-4 h-4 mr-1" />
+        DELIVERY
+      </button>
+      <button class="flex items-center border border-red-600 px-3 py-1 rounded text-sm">
+        <img src="https://img.icons8.com/ios-filled/20/ffffff/shop.png" class="w-4 h-4 mr-1" />
+        PICKUP
+      </button>
+    </div>
+  </div>
+
+  <!-- Center Section -->
+  <div class="bg-[#1C1917] px-3 py-1 rounded text-sm text-center">
+    <p class="text-white font-bold text-xs">Pickup From</p>
+    <p class="text-white text-sm">Defence 26th Street</p>
+  </div>
+
+  <!-- Right Section -->
+  <div class="absolute right-4 flex items-center px-10 space-x-4">
+    <!-- <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" class="w-6 h-6" /> -->
+    <a href="./log in.html"><button class="bg-red-600 px-3 py-1 rounded text-white text-sm">LOGIN</button></a>
+  </div>
+</header>
+
+
+<!-- Sidebar -->
+<section class="fixed top-0 left-0 h-full w-64 bg-[#1C1917] text-white transform -translate-x-full peer-checked:translate-x-0 transition-transform duration-300 z-10 shadow-lg">
+  <div class="p-4">
+    <button class="bg-red-600 text-white px-4 py-2 rounded-md mb-4 w-full">LOGIN</button>
+
+    <hr class="border-gray-600 mb-4"/>
+
+    <ul class="space-y-4">
+      <li class="hover:underline">Store Locator</li>
+      <li class="hover:underline">Track Order</li>
+      <li class="hover:underline">Explore Menu</li>
+    </ul>
+
+    <hr class="my-4 border-gray-600"/>
+
+    <ul class="space-y-2 text-sm">
+      <li>About Us</li>
+      <li>Feedback</li>
+      <li>Terms & Conditions</li>
+      <li>Privacy Policy</li>
+      <li>Contact Us</li>
+      <li>Mitao Bhook</li>
+    </ul>
+  </div>
+</section>
+<!-- Navbar end -->
+ <!-- map section -->
+  <!-- Section Heading -->
+  <section class="px-8 py-10">
+    <h2 class="text-3xl font-extrabold uppercase mb-2">KFC Location - Lahore</h2>
+    <div class="h-1 w-24 bg-red-600 mb-6"></div>
+
+    <!-- Map Embed -->
+    <div class="w-full h-[450px] rounded-xl overflow-hidden shadow-lg border-4 border-red-600">
+      <iframe
+        class="w-full h-full"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13603.85328381646!2d74.3313676!3d31.5203011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391905b791ec6aef%3A0x32ac4c80111d39a1!2sKFC%20MM%20Alam%20Road!5e0!3m2!1sen!2s!4v1720789849919!5m2!1sen!2s"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+    </section>
+    <!-- map end -->
+</body>
+</html>

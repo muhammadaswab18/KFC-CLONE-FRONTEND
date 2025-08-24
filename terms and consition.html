@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KFC Style Navbar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+ 
+</style>
+<body class="bg-black text-white font-sans">
+
+<!-- Toggle Button -->
+<input type="checkbox" id="toggleSidebar" class="peer hidden">
+
+<!-- Navbar start -->
+<header class="relative bg-black text-white py-3 px-14 flex items-center justify-center">
+
+  <!-- Left Section -->
+  <div class="absolute left-4 flex items-center px-10 space-x-4">
+    <!-- Hamburger Toggle -->
+    <label for="toggleSidebar" class="cursor-pointer text-white text-2xl">&#9776;</label>
+
+    <!-- KFC Logo -->
+    <span class="text-red-600 font-bold text-xl">KFC</span>
+
+    <!-- Delivery / Pickup -->
+    <div class="flex space-x-2">
+      <button class="flex items-center bg-black px-3 py-1 rounded text-sm">
+        <img src="https://img.icons8.com/ios-filled/20/ffffff/motorcycle.png" class="w-4 h-4 mr-1" />
+        DELIVERY
+      </button>
+      <button class="flex items-center border border-red-600 px-3 py-1 rounded text-sm">
+        <img src="https://img.icons8.com/ios-filled/20/ffffff/shop.png" class="w-4 h-4 mr-1" />
+        PICKUP
+      </button>
+    </div>
+  </div>
+
+  <!-- Center Section -->
+  <div class="bg-[#1C1917] px-3 py-1 rounded text-sm text-center">
+    <p class="text-white font-bold text-xs">Pickup From</p>
+    <p class="text-white text-sm">Defence 26th Street</p>
+  </div>
+
+  <!-- Right Section -->
+  <div class="absolute right-4 flex items-center px-10 space-x-4">
+    <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" class="w-6 h-6" />
+    <a href="./log in.html"><button class="bg-red-600 px-3 py-1 rounded text-white text-sm">LOGIN</button></a>
+  </div>
+</header>
+
+
+<!-- Sidebar -->
+<section class="fixed top-0 left-0 h-full w-64 bg-[#1C1917] text-white transform -translate-x-full peer-checked:translate-x-0 transition-transform duration-300 z-10 shadow-lg">
+  <div class="p-4">
+    <button class="bg-red-600 text-white px-4 py-2 rounded-md mb-4 w-full">LOGIN</button>
+
+    <hr class="border-gray-600 mb-4"/>
+
+    <ul class="space-y-4">
+      <li class="hover:underline">Store Locator</li>
+      <li class="hover:underline">Track Order</li>
+      <li class="hover:underline">Explore Menu</li>
+    </ul>
+
+    <hr class="my-4 border-gray-600"/>
+
+    <ul class="space-y-2 text-sm">
+      <li>About Us</li>
+      <li>Feedback</li>
+      <li>Terms & Conditions</li>
+      <li>Privacy Policy</li>
+      <li>Contact Us</li>
+      <li>Mitao Bhook</li>
+    </ul>
+  </div>
+</section>
+<!-- Navbar end -->
+ <!-- Terms and Conditions Section -->
+<section class="bg-black text-white px-6 md:px-20 py-16">
+  <div class="max-w-4xl mx-auto text-center">
+    <h1 class="text-3xl md:text-4xl font-extrabold text-gray-100 mb-2">Terms and Conditions</h1>
+    <p class="text-sm text-gray-300 tracking-wide mb-8">KFC TERMS OF USE</p>
+    <p class="text-sm md:text-base text-gray-200 text-left">
+      These Terms of Use ("Terms") govern your use the KFC Corporation ("KFC") Web sites on which they appear, and your use of the features therein. KFC may revise the information, services and the resources contained in this web site from time to time and we reserve the right to make such changes without obligation to notify past, current or prospective visitors.
+    </p>
+
+    <h2 class="text-white font-bold text-left mt-10 mb-2">NO WARRANTY/LIMITATION ON LIABILITY</h2>
+    <p class="text-sm md:text-base text-gray-200 text-left">
+      KFC strives to ensure that the information contained in this web site is accurate and reliable. However, KFC and the World Wide Web (or Web Site Host) are not infallible and errors may sometimes occur. Therefore, to the fullest extent permissible pursuant to applicable law, KFC makes no representations about the reliability of the features of this Site, the KFC Content (defined below), Submitted Content (defined below), or any other Site feature. You acknowledge that any reliance on such material and/or systems will be at your own risk. KFC is not responsible for the information, data, text or other materials that may appear in Submitted Content or may otherwise be submitted by users. Opinions expressed in Submitted Content do not necessarily reflect the opinions of KFC, and KFC does not endorse and has no control over Submitted Content. Submitted Content is not necessarily reviewed by KFC prior to posting and KFC makes no warranties, express or implied, as to the Submitted Content or to the accuracy and reliability of the Submitted Content. KFC makes no representations regarding the amount of time that any KFC Content or Submitted Content will be preserved.
+    </p>
+      
+    <h2 class="text-white font-bold text-left mt-10 mb-2" >COMMUNICATING WITH KFC</h2>
+    <p class="text-sm md:text-base text-gray-200 text-left">
+        On certain areas of our Site, you may be given the ability to contact us by electronic mail, for example, to sign up for services such as e-mail notifications and newsletters about our products, to register for a particular sweepstakes or contest, or to participate in our interactive forums, like chat rooms and message boards. The information that you provide to us through this Site is governed by our Privacy Policy. These areas are designed to give our users the ability to contact us with questions or concerns, to engage in dialogue with us and other Site users, or to take advantage of other features we may provide from time to time. They are not intended for, and should not be used to, submit unsolicited ideas. It is company policy not to accept such unsolicited ideas, concepts, techniques, procedures, methods, systems, designs, plans, charts or similar materials from outside parties. By entering the Site you acknowledge and agree that any materials, ideas or other communications you transmit to us in any manner and for any reason will not be treated as confidential or proprietary. It is KFC's policy not to accept, and to return, any unsolicited ideas, concepts, techniques, procedures, methods, systems, designs, plans, charts or other similar materials. Nevertheless, should you submit such materials, you understand that you have no ownership rights in any ideas you may submit, and you expressly disclaim any rights or causes of action you may have with respect to any  
+    </p>
+
+    <h2 class="text-white font-bold text-left mt-10 mb-2" >KFC PROPERTY</h2>
+   <p class="text-sm md:text-base text-gray-200 text-left">
+    This web site contains many valuable trademarks owned and used by KFC Corporation, and its subsidiaries and affiliates throughout the world. These trademarks are used to distinguish KFC's quality products and services. The text, graphics and html code contained in this web site are the exclusive property of KFC Corporation. ("KFC Content"). KFC Content is protected from reproduction and simulation under national and international laws and except where otherwise noted, is not to be copied, distributed, displayed, reproduced or transmitted in any form, by any means, without the prior express written permission of KFC Corporation. Third party content, such as user-posted content, including graphics, video clips, images, trademarks, trade names, characters, and trademarks and copyrights is the property of the third parties that market or license that content, and is used by KFC subject to license, or subject to the fair use provisions of U.S. copyright or trademark law or made permissible under other applicable law. If you are a trademark or copyright owner and you believe that your trademark or copyright rights have been violated, please go to our Proprietary Rights Complaint Process page and follow the instructions at that area.</p>
+  </div>
+</section>
+<!-- footer -->
+<footer class="bg-[#1a1414] px-6 md:px-20 py-1 -mt-30 h-[400px]"> <!-- Height Increased Here -->
+  <div class="max-w-screen-xl mx-auto grid md:grid-cols-4 gap-8 pt-6">
+    
+    <!-- Column 1 -->
+    <div>
+      <ul class="space-y-2 text-white">
+        <li><a href="#" class="hover:underline">About Us</a></li>
+        <li><a href="#" class="hover:underline">Mitao Bhook</a></li>
+        <li><a href="#" class="hover:underline">Mitao Bhook - Scholarship</a></li>
+        <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+        <li><a href="#" class="hover:underline">Careers</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 2 -->
+    <div>
+      <ul class="space-y-2 text-white">
+        <li><a href="#" class="hover:underline">Contact Us</a></li>
+        <li><a href="#" class="hover:underline">Store Locator</a></li>
+        <li><a href="#" class="hover:underline">Track Order</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div>
+      <ul class="space-y-2 text-white">
+        <li><a href="#" class="hover:underline">Terms & Conditions</a></li>
+      </ul>
+      <!-- Social Icons -->
+      <div class="flex space-x-3 mt-4">
+        <i class="fa-brands fa-youtube"></i>
+      <i class="fa-brands fa-instagram"></i>
+       <i class="fa-brands fa-facebook"></i>
+      </div>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="space-y-3">
+      <img src="./googleplay.png" class="h-10" alt="App Store" />
+      <img src="./apple.png" class="h-10" alt="Google Play" />
+    </div>
+  </div>
+
+  <!-- Bottom Section -->
+  <div class="mt-10 border-t border-gray-700 pt-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+    <p>2025 <span class="font-bold text-white">KFC</span>. All rights reserved</p>
+    <p class="mt-2 md:mt-0">
+      Powered by <span class="text-red-600 font-semibold">SimpleX Technology Solutions</span>
+    </p>
+  </div>
+</footer>
+
+ </body>
+</html>

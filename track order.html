@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!-- Navbar start -->
+<header class="relative bg-black text-white py-3 px-14 flex items-center justify-center">
+
+  <!-- Left Section -->
+  <div class="absolute left-4 flex items-center px-10 space-x-4">
+    <!-- Hamburger Toggle -->
+    <label for="toggleSidebar" class="cursor-pointer text-white text-2xl">&#9776;</label>
+
+    <!-- KFC Logo -->
+    <span class="text-red-600 font-bold text-xl">KFC</span>
+
+    <!-- Delivery / Pickup -->
+    <div class="flex space-x-2">
+      <button class="flex items-center bg-black px-3 py-1 rounded text-sm">
+        <img src="https://img.icons8.com/ios-filled/20/ffffff/motorcycle.png" class="w-4 h-4 mr-1" />
+        DELIVERY
+      </button>
+      <button class="flex items-center border border-red-600 px-3 py-1 rounded text-sm">
+        <img src="https://img.icons8.com/ios-filled/20/ffffff/shop.png" class="w-4 h-4 mr-1" />
+        PICKUP
+      </button>
+    </div>
+  </div>
+
+  <!-- Center Section -->
+  <div class="bg-[#1C1917] px-3 py-1 rounded text-sm text-center">
+    <p class="text-white font-bold text-xs">Pickup From</p>
+    <p class="text-white text-sm">Defence 26th Street</p>
+  </div>
+
+  <!-- Right Section -->
+  <div class="absolute right-4 flex items-center px-10 space-x-4">
+    <!-- <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" class="w-6 h-6" /> -->
+    <a href="./log in.html"><button class="bg-red-600 px-3 py-1 rounded text-white text-sm">LOGIN</button></a>
+  </div>
+</header>
+
+
+<!-- Sidebar -->
+<section class="fixed top-0 left-0 h-full w-64 bg-[#1C1917] text-white transform -translate-x-full peer-checked:translate-x-0 transition-transform duration-300 z-10 shadow-lg">
+  <div class="p-4">
+    <button class="bg-red-600 text-white px-4 py-2 rounded-md mb-4 w-full">LOGIN</button>
+
+    <hr class="border-gray-600 mb-4"/>
+
+    <ul class="space-y-4">
+      <li class="hover:underline">Store Locator</li>
+      <li class="hover:underline">Track Order</li>
+      <li class="hover:underline">Explore Menu</li>
+    </ul>
+
+    <hr class="my-4 border-gray-600"/>
+
+    <ul class="space-y-2 text-sm">
+      <li>About Us</li>
+      <li>Feedback</li>
+      <li>Terms & Conditions</li>
+      <li>Privacy Policy</li>
+      <li>Contact Us</li>
+      <li>Mitao Bhook</li>
+    </ul>
+  </div>
+</section>
+<!-- Navbar end -->
+ <section class="bg-black text-white font-sans min-h-screen flex items-center justify-center px-4">
+
+  <div class="max-w-2xl w-full bg-[#1c1c1c] p-6 rounded-lg">
+    
+    <!-- Heading -->
+    <div class="flex items-center mb-6">
+      <button class="text-red-600 text-xl mr-2">&#8592;</button>
+      <h2 class="text-2xl font-extrabold">Track Order</h2>
+    </div>
+
+    <!-- Form -->
+    <form class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      
+      <!-- Phone Number -->
+      <div>
+        <label class="block text-sm text-gray-300 mb-1 font-semibold">
+          Phone Number <span class="text-xs text-gray-400">(3XXXXXXXXXX)</span> <span class="text-red-500">*</span>
+        </label>
+        <div class="flex items-center bg-[#1c1c1c] px-3 py-2 rounded-md border-b border-white focus-within:border-red-600">
+          <span class="mr-2 text-white">+92</span>
+          <input type="text" class="bg-transparent w-full focus:outline-none text-white placeholder-gray-400" placeholder="3001234567" />
+        </div>
+      </div>
+
+      <!-- Order ID -->
+      <div>
+        <label class="block text-sm text-gray-300 mb-1 font-semibold">
+          Order ID <span class="text-red-500">*</span>
+        </label>
+        <div class="flex items-center bg-[#1c1c1c] px-3 py-2 rounded-md border-b border-white focus-within:border-red-600">
+          <input type="text" class="bg-transparent w-full focus:outline-none text-white placeholder-gray-400" placeholder="Enter Order ID" />
+        </div>
+      </div>
+
+      <!-- Track Button -->
+      <div class="col-span-1 md:col-span-2 mt-4">
+        <button type="submit" class="bg-[#650c1e] w-full py-2 text-white font-semibold rounded-md hover:bg-red-700 transition">
+          TRACK
+        </button>
+      </div>
+    </form>
+  </div>
+
+</section>
+</body>
+</html>

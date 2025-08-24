@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KFC Style Navbar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+</style>
+<body class="bg-black text-white font-sans">
+
+<!-- Toggle Button -->
+<input type="checkbox" id="toggleSidebar" class="peer hidden">
+
+<!-- Navbar start -->
+<header class="relative bg-black text-white py-3 px-14 flex items-center justify-center">
+
+  <!-- Left Section -->
+  <div class="absolute left-4 flex items-center px-10 space-x-4">
+    <!-- Hamburger Toggle -->
+    <label for="toggleSidebar" class="cursor-pointer text-white text-2xl">&#9776;</label>
+
+    <!-- KFC Logo -->
+    <span class="text-red-600 font-bold text-xl">KFC</span>
+
+    <!-- Delivery / Pickup -->
+    <div class="flex space-x-2">
+      <button class="flex items-center bg-black px-3 py-1 rounded text-sm">
+        <img src="https://img.icons8.com/ios-filled/20/ffffff/motorcycle.png" class="w-4 h-4 mr-1" />
+        DELIVERY
+      </button>
+      <button class="flex items-center border border-red-600 px-3 py-1 rounded text-sm">
+        <img src="https://img.icons8.com/ios-filled/20/ffffff/shop.png" class="w-4 h-4 mr-1" />
+        PICKUP
+      </button>
+    </div>
+  </div>
+
+  <!-- Center Section -->
+  <div class="bg-[#1C1917] px-3 py-1 rounded text-sm text-center">
+    <p class="text-white font-bold text-xs">Pickup From</p>
+    <p class="text-white text-sm">Defence 26th Street</p>
+  </div>
+
+  <!-- Right Section -->
+  <div class="absolute right-4 flex items-center px-10 space-x-4">
+    <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" class="w-6 h-6" />
+    <a href="./log in.html"><button class="bg-red-600 px-3 py-1 rounded text-white text-sm">LOGIN</button></a>
+  </div>
+</header>
+
+
+<!-- Sidebar -->
+<section class="fixed top-0 left-0 h-full w-64 bg-[#1C1917] text-white transform -translate-x-full peer-checked:translate-x-0 transition-transform duration-300 z-10 shadow-lg">
+  <div class="p-4">
+    <button class="bg-red-600 text-white px-4 py-2 rounded-md mb-4 w-full">LOGIN</button>
+
+    <hr class="border-gray-600 mb-4"/>
+
+    <ul class="space-y-4">
+      <li class="hover:underline">Store Locator</li>
+      <li class="hover:underline">Track Order</li>
+      <li class="hover:underline">Explore Menu</li>
+    </ul>
+
+    <hr class="my-4 border-gray-600"/>
+
+    <ul class="space-y-2 text-sm">
+      <li>About Us</li>
+      <li>Feedback</li>
+      <li>Terms & Conditions</li>
+      <li>Privacy Policy</li>
+      <li>Contact Us</li>
+      <li>Mitao Bhook</li>
+    </ul>
+  </div>
+</section>
+<!-- Navbar end -->
+
+ 
+  
+
+  <!-- Main Content -->
+  <div class="max-w-4xl mx-auto px-4 py-6 text-center">
+    <h1 class="text-3xl font-bold mb-4">Privacy Policy</h1>
+    <h2 class="text-xl font-semibold mb-1">USER AGREEMENT</h2>
+    <h3 class="text-lg font-medium mb-2">FOR USE OF KFC WEBSITE, MOBILE AND KIOSK APPLICATION</h3>
+    <p class="text-sm text-gray-300 mb-6">Revised on 04.09.2025</p>
+  </div>
+
+  <!-- Section Content -->
+  <div class="max-w-4xl mx-auto px-6 py-4">
+    <h4 class="text-lg font-semibold mb-4">1. DEFINED TERMS</h4>
+    
+
+    <p class="mb-4">
+      <span class="font-bold text-white">‘Agreement’</span> means this user agreement.
+    </p>
+
+    <p class="mb-4">
+      <span class="font-bold text-white">‘Application’</span> means KFC-branded application developed by the Company for iOS and Android mobile operating systems, the website, and for the Self-Service Kiosk to enable ordering and purchasing meals in KFC restaurants, delivering meals, and informing the User about news and promotions of the Company. The provisions of the Agreement also apply to chat bots to the extent that they duplicate the functionality of the Application.
+    </p>
+
+    <p class="mb-4">
+      <span class="font-bold text-white">‘Self-Service Kiosk’</span> means a machine that allows customers to choose and pay for orders themselves, without involving the restaurant staff in the process.
+    </p>
+
+     <p class="mb-4">
+      <span class="font-bold text-white">‘User’</span> means a capable individual who has gone through the authorization process or started using the Self-Service Kiosk applications, given his or her consent to personal data processing, and installed the Application on his or her mobile device.
+    </p>
+
+     <p class="mb-4">
+      <span class="font-bold text-white">‘Company’ </span>means Gray Mackenzie Restaurants International Limited(GMRIL) registered in the Companies Ordinance, 1984 (XLVII of 1984) (now the Companies Act, 2017) in Pakistan under the State Registration Number K-06243 at Securities & Exchange Commission of Pakistan (SECP), Government of Pakistan.
+      </p>
+     <p class="mb-4">
+      <span class="font-bold text-white"> ‘Order Collection Time’</span> means time (hours/minutes) chosen/determined by the User to receive/collect the Order at the Restaurant.
+      </p>
+
+       <h3 class="text-lg font-semibold mb-4">2. GENERAL PROVISIONS</h3>
+            
+        <p class="mb-4">
+      <span class="font-bold text-white"> ‘2.1’</span> means time (hours/minutes) chosen/determined by the User to receive/collect the Order at the Restaurant.
+      </p>
+
+        <p class="mb-4">
+      <span class="font-bold text-white"> ‘2.2’</span> Using the Application, a User can receive the Order service by forming the Order in the Application from the meals/products offered in the KFC restaurant selected by the User and pay for it using one of the payment methods available.
+      </p>
+
+        <p class="mb-4">
+      <span class="font-bold text-white"> ‘2.3’</span> The Agreement shall come into force for the User upon installation of the Application/start of using the Kiosk and continue for an indefinite period. The effective version of the Agreement is an open document, published on the Internet and available to any User at: www.kfcpakistan.com.The Company may amend the Agreement. When amendments are made to the Agreement, the Company shall publish a new effective version of the Agreement, and the publication date is the date when a new version of the Agreement comes into force. The User shall be solely responsible for checking if the Agreement, which content can be changed/supplemented, is up-to-date. The User shall bear the risk of delay in getting familiar with the terms of the Agreement.
+      </p>
+
+       <h3 class="text-lg font-semibold mb-4">3.PERSONAL DATA PROCESSING POLICY</h3>
+        <p class="mb-4">
+      <span class="font-bold text-white"> ‘3.1’</span> The purpose of processing of Users’ personal data is to organize and perform interaction between the Company and the User; it implies: registration/authorization of the User in the systems (including on the website, in the mobile application, at self-service kiosks, in chat bots), placing, collecting or delivering orders, providing the User with services in the food service sector, running promotional, marketing and information campaigns, taking polls and conducting marketing researches, administering loyalty programs, User data enrichment and segmentation, informing the User about promotions, discounts and special offers via bulk messaging and bulk e-mailing, improving the quality of the service and goods provided and their promotion, informational support of the User, administering complaints and organization of interaction with the User, including with assistance of third parties.
+      </p>
+
+       <p class="mb-4">
+      <span class="font-bold text-white"> ‘3.2’</span> Personal data processing implies any actions (operations) or combination of actions (operations) of personal data processing using any processing methods. Possible actions performed by the Company with personal data include collection, recording, systematization, accumulation, storage, specification (update, change), extraction, use, transfer (distribution, provision, access), depersonalization, blocking, deletion, destruction; cross-border transfer, including in foreign countries that do not provide adequate protection of rights of personal data subjects (including in the UAE and the USA). The Company may engage third parties in User personal data processing, transfer User personal data to Company’s franchisor, KFC MENAPAKT FZ LLC (the UAE legal entity) and to third parties or delegate User personal data processing to third parties, or delegate right to transfer User personal data and delegate User personal data processing to KFC MENAPAKT FZ LLC and third parties, if it is necessary in order to achieve personal data processing goals under this Agreement.
+      </p>
+
+       <p class="mb-4">
+      <span class="font-bold text-white" > ‘3.3’</span> By accepting the terms of this Agreement, the User confirms that consent is given indefinitely, until its withdrawal, the User is aware of his or her rights and obligations provided in the Law of Constitution of the Islamic Republic of Pakistan, in particular the right to access his or her personal data, to withdraw his or her consent. The User may withdraw his or her consent to personal data processing by the Company using the feedback form on the website where the User’s phone number, email or social network identifier specified during sign-up, must be specified. The User is aware that the User in the Company’s system is identified by a phone number, email or social network identifier specified during sign-up, and acknowledges that if the phone number, email or social network identifier are not specified in the request, the Company will have the right to continue processing the User personal data. User’s personal data will be deleted or anonymized once it is no longer required for processing, in accordance with applicable data protection laws and internal retention policies.
+      </p>
+  </div>
+
+   <!-- footer strt -->
+<footer class="bg-[#1a1414] px-6 md:px-20 py-1 -mt-30 h-[400px]"> <!-- Height Increased Here -->
+  <div class="max-w-screen-xl mx-auto grid md:grid-cols-4 gap-8 pt-6">
+    
+    <!-- Column 1 -->
+    <div>
+      <ul class="space-y-2 text-white">
+        <li><a href="#" class="hover:underline">About Us</a></li>
+        <li><a href="#" class="hover:underline">Mitao Bhook</a></li>
+        <li><a href="#" class="hover:underline">Mitao Bhook - Scholarship</a></li>
+        <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+        <li><a href="#" class="hover:underline">Careers</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 2 -->
+    <div>
+      <ul class="space-y-2 text-white">
+        <li><a href="#" class="hover:underline">Contact Us</a></li>
+        <li><a href="#" class="hover:underline">Store Locator</a></li>
+        <li><a href="#" class="hover:underline">Track Order</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div>
+      <ul class="space-y-2 text-white">
+        <li><a href="#" class="hover:underline">Terms & Conditions</a></li>
+      </ul>
+      <!-- Social Icons -->
+      <div class="flex space-x-3 mt-4">
+        <i class="fa-brands fa-youtube"></i>
+      <i class="fa-brands fa-instagram"></i>
+       <i class="fa-brands fa-facebook"></i>
+      </div>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="space-y-3">
+      <img src="./googleplay.png" class="h-10" alt="App Store" />
+      <img src="./apple.png" class="h-10" alt="Google Play" />
+    </div>
+  </div>
+
+  <!-- Bottom Section -->
+  <div class="mt-10 border-t border-gray-700 pt-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+    <p>2025 <span class="font-bold text-white">KFC</span>. All rights reserved</p>
+    <p class="mt-2 md:mt-0">
+      Powered by <span class="text-red-600 font-semibold">SimpleX Technology Solutions</span>
+    </p>
+  </div>
+</footer>
+
+  <!-- Bottom Section -->
+  <div class="mt-10 border-t border-gray-700 pt-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+    <p>2025 <span class="font-bold text-white">KFC</span>. All rights reserved</p>
+    <p class="mt-2 md:mt-0">
+      Powered by <span class="text-red-600 font-semibold">SimpleX Technology Solutions</span>
+    </p>
+  </div>
+</footer>
+
+
+
+ </body>
+</html>
